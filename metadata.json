@@ -1,0 +1,6 @@
+{
+  "name": "TikTok Live Space Battle",
+  "description": "An interactive full-window retro space battle simulator between Faction 1 and Faction 2, triggered by simulated or real TikTok Live comments and gifts, featuring custom profile avatars, dynamic lasers, and sound synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

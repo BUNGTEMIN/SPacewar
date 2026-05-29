@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #050508;
+  color: #f5f5f7;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+}
+
+/* Translucent Glowing Accents for Sophisticated Dark design */
+.neon-glow-red {
+  box-shadow: 0 0 15px rgba(220, 38, 38, 0.45);
+}
+
+.neon-glow-blue {
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.45);
+}
+
+.neon-glow-white {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+}
+
+.sophisticated-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0);
+  background-size: 50px 50px;
+}
+
+.sophisticated-grid-large {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 120px 120px;
+  background-position: 25px 25px;
+}
+
